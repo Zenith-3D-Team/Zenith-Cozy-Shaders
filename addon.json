@@ -1,9 +1,10 @@
 {
   "id": "cozy-shaders",
   "name": "Cozy shaders",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "api": 1.7,
   "entry": "main.gd",
+  "model_pack": "models",
   "author": "Zenith",
   "description": "Cozy look for Zenith (Cozy Pastel, Sakura, Warm Storybook, Airy Sky, and Vibrant Cartoon presets) with adjustable contours, sky rim-lighting, warm/cool toning, Cozy skybox, and ambient petals & fireflies."
 }
