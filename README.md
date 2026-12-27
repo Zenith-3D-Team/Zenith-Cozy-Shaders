@@ -10,6 +10,8 @@ In the Zenith launcher open Add-ons, the Official tab, press Install, then switc
 `cozy-shaders_<version>.zip` from Releases and put it in Zenith's Add-ons folder. Zenith up to 0.3.3 came with an
 earlier version of this add-on; from 0.3.4 it isn't in the download.
 
+Switching it on shows the Cozy look at once (Zenith 0.3.4 or newer; before, pick it in Settings > Graphics > Look); switching it off brings back the look you had.
+
 ## The Cozy models
 
 From 0.8.0 the zip carries the Cozy model pack in `models/` (needs Zenith 0.3.4 or newer for the models; an older

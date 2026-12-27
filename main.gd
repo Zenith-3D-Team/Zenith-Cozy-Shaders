@@ -213,6 +213,9 @@ func addon_start(a) -> void:
 	if api.in_game():
 		on_start.call()
 
+	if api.shaders.has_method("switched_on") and api.shaders.switched_on():
+		api.shaders.use_look(LOOK_COZY)  # just switched on: over any look, which comes back when it is switched off
+		return
 	var cur: String = str(api.shaders.current_look()) if api.shaders.has_method("current_look") else ""
 	if not cur.contains("/") or cur.begins_with("cozy-shaders/") or cur.begins_with("stylized-shaders/"):
 		if cur != LOOK_COZY:
