@@ -1,4 +1,4 @@
-# Cozy shaders
+# Cozy Look
 
 An add-on for [Zenith](https://github.com/Zenith-3D-Team/Zenith), Factorio in 3D.
 
@@ -8,7 +8,7 @@ Cozy look for Zenith (Cozy Pastel, Sakura, Warm Storybook, Airy Sky, and Vibrant
 
 In the Zenith launcher open Add-ons, the Official tab, press Install, then switch it on. Or download
 `cozy-shaders_<version>.zip` from Releases and put it in Zenith's Add-ons folder. Zenith up to 0.3.3 came with an
-earlier version of this add-on; from 0.3.4 it isn't in the download.
+earlier version of this add-on, called Cozy shaders; from 0.3.4 it isn't in the download.
 
 Switching it on shows the Cozy look at once (Zenith 0.3.4 or newer; before, pick it in Settings > Graphics > Look); switching it off brings back the look you had.
 

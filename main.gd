@@ -1,5 +1,5 @@
 extends Node
-## Cozy shaders: unified Cozy look for Zenith (add-on API 1.5+, api.shaders).
+## Cozy Look: unified Cozy look for Zenith (add-on API 1.5+, api.shaders).
 ## Combines Pastel (Natural, Sakura, Warm Storybook, Airy Sky) and Vibrant Cartoon
 ## into one customizable Cozy look with presets, adjustable contours, grazing sky
 ## rim-light, warm/cool toning, Cozy skybox, and ambient petals & fireflies.
@@ -303,7 +303,7 @@ func _register() -> void:
 
 	var cozy_look := {
 		"name": "Cozy",
-		"description": "Cozy look combining Pastel & Cartoon presets, adjustable contours, grazing sky rim-light, warm/cool toning, Cozy skybox, and ambient petals & fireflies (Cozy shaders add-on).",
+		"description": "Cozy look combining Pastel & Cartoon presets, adjustable contours, grazing sky rim-light, warm/cool toning, Cozy skybox, and ambient petals & fireflies (Cozy Look add-on).",
 		"model_pack": "Cozy",
 		"ui_skin": "cozy",
 		"tonemap": Environment.TONE_MAPPER_FILMIC if angled else Environment.TONE_MAPPER_LINEAR,
